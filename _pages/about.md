@@ -4,7 +4,7 @@ title: about
 permalink: /
 subtitle: 
   <strong>
-    Associate Head and Professor, Division of Emerging Interdisciplinary Areas, <br>
+    Head and Professor, Division of Emerging Interdisciplinary Areas, <br>
     Director of Media Intelligence Research Center, <br> 
     The Hong Kong University of Science and Technology
   </strong>
